@@ -3,7 +3,7 @@
   "name": "io.github.theluckystrike/pypi-package-metadata-releases-mcp",
   "title": "PyPI Package Metadata & Releases MCP",
   "description": "Live PyPI metadata, release history, pypistats downloads, Python versions, and dependencies.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/pypi-package-metadata-releases-mcp",
     "source": "github"
