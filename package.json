@@ -1,0 +1,55 @@
+{
+  "name": "pypi-package-metadata-releases-mcp",
+  "version": "1.0.0",
+  "description": "Live PyPI JSON API and pypistats.org over MCP for Python package metadata, release history, download statistics, Python version compatibility, and dependency inspection.",
+  "type": "module",
+  "license": "MIT",
+  "author": "theluckystrike",
+  "mcpName": "io.github.theluckystrike/pypi-package-metadata-releases-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/pypi-package-metadata-releases-mcp"
+  },
+  "homepage": "https://www.mcpstamp.com/free-servers/pypi-package-metadata-releases-mcp/",
+  "bin": {
+    "pypi-package-metadata-releases-mcp": "dist/stdio.js"
+  },
+  "main": "dist/stdio.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && vitest run",
+    "start": "node dist/stdio.js",
+    "deploy": "wrangler deploy --config wrangler.toml",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^3.2.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "pypi",
+    "python",
+    "pypistats",
+    "package-metadata",
+    "dependencies",
+    "releases",
+    "devsecops",
+    "cloudflare-workers"
+  ]
+}

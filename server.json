@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/pypi-package-metadata-releases-mcp",
+  "title": "PyPI Package Metadata & Releases MCP",
+  "description": "Live PyPI metadata, release history, pypistats downloads, Python versions, and dependencies.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/theluckystrike/pypi-package-metadata-releases-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/pypi-package-metadata-releases-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://pypi-package-metadata-releases-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}
